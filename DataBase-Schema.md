@@ -46,10 +46,10 @@ id | int | not null, primary key
 userId |int| not null
 address |varchar| not null
 city |varchar| not null
-state/hold |varchar| not null
+state |varchar| not null
 country |varchar| not null
 name |varchar| not null
-price/gold |decimal| not null
+legend |varchar| not null
 createdAt | timestamp | not null
 updatedAt | timestamp | not null
 * userId references users.id
