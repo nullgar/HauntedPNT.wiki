@@ -1,5 +1,6 @@
 ![HauntedPNT](https://user-images.githubusercontent.com/61948122/179062432-2bae75d6-8eb6-4079-8628-741aa480f2ef.png)
 
+[DB Schema ](https://dbdiagram.io/d/62b4e30f69be0b672c2fe423)
 
 ## Users
 column name | data type | details
