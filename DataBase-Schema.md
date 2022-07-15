@@ -1,5 +1,6 @@
 
-![HauntedPNT](https://user-images.githubusercontent.com/61948122/179121233-3b2bac41-a1dd-424b-8595-bac163868829.png)
+![HauntedPNT](https://user-images.githubusercontent.com/61948122/179125376-74007d2e-6d3f-41d6-be44-770584bcbe16.png)
+
 
 
 [DB Schema ](https://dbdiagram.io/d/62b4e30f69be0b672c2fe423)
@@ -15,6 +16,10 @@ createdAt | datetime | not null
 updatedAt | datetime | not null
 * username and email must have unique values
 
+## Users Relationships 
+* A User has many Locations
+* A User has many Reviews
+
 
 ## Reviews
 column name | data type | details
@@ -28,8 +33,14 @@ createdAt | timestamp | not null
 updatedAt | timestamp | not null
 
 
-* userId references users.id
+* userId references users.id 
 * locationId references location.id
+
+## Reviews Relationships 
+* A Review belongs to one User
+* A review belongs to one Location
+
+
 
 ## Images 
 column name | data type | details
@@ -41,6 +52,9 @@ createdAt | timestamp | not null
 updatedAt | timestamp | not null
 
 * locationId references location.id
+
+## Images Relationships 
+* Images belong to one Location
 
 # Location 
 column name | data type | details
@@ -56,3 +70,8 @@ legend |varchar| not null
 createdAt | timestamp | not null
 updatedAt | timestamp | not null
 * userId references users.id
+
+## Location Relationships 
+* A Location belongs to one User
+* A location has many Images
+* A Location has many reviews
