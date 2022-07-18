@@ -1,5 +1,6 @@
 
-![HauntedPNT](https://user-images.githubusercontent.com/61948122/179125376-74007d2e-6d3f-41d6-be44-770584bcbe16.png)
+![HauntedPNT](https://user-images.githubusercontent.com/61948122/179573879-3467e1d9-a880-4bc8-93e3-003a1e7282c6.png)
+
 
 
 
